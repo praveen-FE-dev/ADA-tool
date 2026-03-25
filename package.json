@@ -1,0 +1,15 @@
+{
+  "name": "ada-scanner",
+  "version": "1.0.0",
+  "description": "ADA accessibility scanner — scans current Chrome tab with axe-core",
+  "main": "scan.js",
+  "scripts": {
+    "scan": "node scan.js"
+  },
+  "dependencies": {
+    "axe-core": "^4.9.1",
+    "playwright": "^1.43.0",
+    "chalk": "^4.1.2",
+    "open": "^8.4.2"
+  }
+}
